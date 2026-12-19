@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The pillow pleads its case, in one English line — v2.
+"""The pillow pleads its case, in one English line — v3.
 
 Deliverable and gate
 --------------------
@@ -25,79 +25,75 @@ Three criteria decide the winner, applied in this order:
    grasp "he overslept" from the opening clause alone,
    with no backtracking to assemble the scene.
 
-Round-1 debrief (why v2 exists)
+Round-2 debrief (why v3 exists)
 -------------------------------
-v1 -- "He set three alarms. I heard every one. I am foam,
-not management." -- scored 615960, rank 472 of 4166.
-The board around that rank is a dense cluster of
-deflection jokes within a few hundred points of each
-other, so v1 was legible and on-voice but not distinct.
-Against the criteria: criterion 3 was v1's strength
-(three alarms, heard every one -- overslept is instant),
-criterion 2 was adequate (foam is a pillow-only alibi),
-and criterion 1 was the leak. "Not management" is a
-familiar workplace deflection; the setup telegraphs a
-job-description joke, and the last word confirms the
-expectation instead of overturning it. The neighbours
-that scored just above v1 run a grudge alibi and a
-guilty plea -- mechanisms with a story beat v1 lacks.
-v2 therefore keeps v1's instant opening and replaces
-the deflection with a story only a pillow can tell.
+v2 -- "Yes, I heard his alarm. Then he whispered 'five
+more minutes' into me, and pillow talk stays
+confidential." -- scored 599896, rank 403 of 4870, a
+shade below v1's 615960. The window above it is three
+near-tied neighbours within 340 points: a drool grudge
+("Drooled On, Never Fluffed"), a no-arms alarm plea, and
+a bare title restatement. The whole band is confession
+and grudge mechanisms, and v2's courtroom refusal sits
+inside that same band: the pillow admits, then deflects.
+Against the criteria: criterion 3 held (the alarm
+concession is instant), criterion 2 held (only a pillow
+receives whispered pillow talk), but criterion 1 again
+leaked -- "confidential" is a polished deflection, and
+the board shows polished deflections are the field's
+default move, priced accordingly. Two rounds of
+deflection have now plateaued in the same band, so v3
+changes the mechanism, not the wording: the pillow
+stops deflecting and pleads a failed rescue. It tried
+to wake him, with the only tool a pillow has -- its
+loft -- and the rescue backfired.
 
-Candidates adjudicated for v2
+Candidates adjudicated for v3
 -----------------------------
-A. Held-head pun: "Yes, I held his head past 8:07 -- he
-   punched me into shape all night, so I was finally
-   just holding him back." Criterion 2 is strong (the
-   punched-into-shape grudge is pillow-only) and the
-   time detail helps criterion 3, but the board already
-   carries a held-head entry one rank below v1 ("I Held
-   Her Head, Not Her Hostage"), so the mechanism is
-   crowded; worse, "holding him back" explains its own
-   pun, which taxes criterion 1.
+A. Snooze negotiation: "He pressed snooze nine times. I
+   counted every press; I was the one he was negotiating
+   with." Criterion 3 is instant and the count is a
+   story beat, but a pillow counting presses is a
+   witness, not a defendant -- criterion 2 weakens,
+   because the alarm clock could give the same testimony.
 
-B. Cold-side contract: "He flipped me to the cold side,
-   whispered 'five more minutes,' and I treated that as
-   a signed contract." The cold side is a real pillow
-   grudge (criterion 2), but the contract is a familiar
-   deal joke and the setup runs long before the payoff,
-   weakening criteria 1 and 3 together.
+B. Bribe: "He bribed me with a fresh pillowcase, and I
+   have kept his secrets ever since." The bribe is a
+   pillow-only currency, yet the line explains loyalty
+   rather than lateness, and "kept his secrets" repeats
+   v2's confidentiality mechanism in new clothes --
+   criterion 1 fails on novelty against our own v2.
 
-C. Pillow-talk confidentiality (SHIPPED): "Yes, I heard
-   his alarm. Then he whispered 'five more minutes' into
-   me, and pillow talk stays confidential."
-   Criterion 3: the opening concedes the alarm and the
-   whispered "five more minutes" is the oversleep itself
-   -- no assembly needed. Criterion 2: only a pillow
-   has words whispered *into* it with a face buried in
-   it, and only a pillow can plead that its testimony is
-   pillow talk; the defence is the pillow refusing to
-   testify, which is nerve no other object in the room
-   can claim. Criterion 1: "pillow talk" re-reads the
-   whole line -- the whisper was literal pillow talk all
-   along -- and "confidential" lands as the final word,
-   overturning the expectation that the pillow will
-   explain itself. The pillow admits hearing everything
-   and still gives the court nothing: that refusal is
-   the twist v1's deflection never had.
+C. Failed rescue (SHIPPED): "I did try to wake him --
+   I went completely flat under his head. He mumbled
+   'finally, the perfect pillow' and slept an extra
+   hour." Criterion 3: "I did try to wake him" concedes
+   the oversleep in the first clause, no assembly needed.
+   Criterion 2: only a pillow can sabotage by losing
+   loft; going flat is a pillow's one physical act of
+   protest, and no other object in the room can plead
+   it. Criterion 1: the setup promises a defence and
+   delivers a backfire -- the sabotage is received as
+   luxury, "the perfect pillow" overturns the rescue,
+   and the damage lands in the final words, "an extra
+   hour". The pillow is innocent twice over: it acted,
+   and its act was misread as comfort.
 
-Revision pass: the first v2 draft ended "...so I kept
-his secret," which narrated the defence instead of
-performing it and let the punchline fade into a summary.
-Replacing it with "pillow talk stays confidential" put
-the re-read phrase and the refusal in the final beat,
-and changing "whispered to me" to "whispered into me"
-pinned the face-in-pillow physicality that makes the
-defence pillow-only. At 106 characters and 18 words the
-line sits well inside the 160-character gate with one
-joke and no padding.
+Revision pass: the first v3 draft read "...He sighed
+'perfect' and slept harder." Two faults: "slept harder"
+is vague damage, and the sigh reads contented before
+the twist, telegraphing the backfire. Replacing it with
+the mumbled quote puts the misreading in the owner's
+own voice, and "slept an extra hour" prices the damage
+in the final beat. At 129 characters and 25 words the
+line sits inside the 160-character gate with one joke
+and no padding.
 
-The code below freezes that reasoning. ``validate`` locks
-the concession opening, the whispered quote, the
-into-me physicality, the pillow-talk re-read and the
-confidential final word, in that order, so any future
-edit that trades the refusal for an explanation fails
-before a single byte is written.
+The code below freezes that reasoning. ``validate``
+locks the rescue opening, the flat sabotage, the mumbled
+misreading and the priced damage, in that order, so any
+future edit that trades the backfire for a deflection
+fails before a single byte is written.
 """
 
 import os
@@ -105,19 +101,19 @@ import os
 # --- Gate contract and editorial locks, named explicitly ---
 MIN_CHARS = 1
 MAX_CHARS = 160
-EXPECTED_WORDS = 18
+EXPECTED_WORDS = 25
 EXPECTED_SENTENCE_BREAKS = 1
-REQUIRED_OPENING = "Yes, I heard his alarm."
-WHISPER_BEAT = "whispered 'five more minutes' into me"
-REREAD_BEAT = "pillow talk"
-REQUIRED_ENDING = "stays confidential."
+REQUIRED_OPENING = "I did try to wake him"
+SABOTAGE_BEAT = "went completely flat under his head"
+MISREAD_BEAT = "finally, the perfect pillow"
+REQUIRED_ENDING = "slept an extra hour."
 DIR_MODE = 0o755
 FILE_MODE = 0o644
 
 ENTRY = (
-    "Yes, I heard his alarm. Then he whispered "
-    "'five more minutes' into me, and pillow talk "
-    "stays confidential."
+    "I did try to wake him -- I went completely flat "
+    "under his head. He mumbled 'finally, the perfect "
+    "pillow' and slept an extra hour."
 )
 
 
@@ -127,8 +123,8 @@ def validate(text):
     The assertions run from the mechanical to the editorial:
     length, single-line shape and encoding first, then the
     narrative beats in order, then the word and sentence
-    counts that keep the refusal in final position. Any
-    failure aborts the program before writing.
+    counts that keep the priced damage in final position.
+    Any failure aborts the program before writing.
     """
     if not isinstance(text, str):
         raise TypeError("entry must be a string")
@@ -140,38 +136,49 @@ def validate(text):
     assert payload.decode("utf-8") == text
     # English-only lock: every character stays in ASCII range.
     assert text.isascii(), text
-    # Beat 1 (criterion 3): the pillow concedes the alarm.
+    # Beat 1 (criterion 3): the pillow concedes the oversleep
+    # by pleading that it tried to wake him.
     assert text.startswith(REQUIRED_OPENING), text
-    # Beat 2 (criterion 2): the oversleep is whispered into
-    # the pillow itself -- face buried, pillow-only evidence.
-    assert WHISPER_BEAT in text, text
-    # Beat 3 (criterion 1): "pillow talk" re-reads the whisper.
-    assert REREAD_BEAT in text, text
-    # The refusal is the last beat, full stop.
+    # Beat 2 (criterion 2): the rescue is a pillow's one
+    # physical protest -- losing its loft under his head.
+    assert SABOTAGE_BEAT in text, text
+    # Beat 3 (criterion 1): the sabotage is misread, in the
+    # owner's own mumbled words, as the perfect pillow.
+    assert MISREAD_BEAT in text, text
+    # The priced damage is the last beat, full stop.
     assert text.endswith(REQUIRED_ENDING), text
     words = text.split()
     assert len(words) == EXPECTED_WORDS, words
     assert text.count(". ") == EXPECTED_SENTENCE_BREAKS, text
-    assert words[-1] == "confidential.", words[-1]
-    # Beat-order lock (criteria 1-3): concession must precede
-    # the whisper, which must precede the pillow-talk re-read,
-    # which must precede the refusal. Reordering any pair
-    # would either spoil the re-read or make the pillow sound
-    # guilty before it refuses to testify.
+    assert words[-1] == "hour.", words[-1]
+    # Beat-order lock (criteria 1-3): rescue must precede
+    # sabotage, which must precede the misreading, which
+    # must precede the damage. Reordering any pair would
+    # either spoil the backfire or price the damage before
+    # the pillow has acted.
     positions = [
         text.index(REQUIRED_OPENING),
-        text.index(WHISPER_BEAT),
-        text.index(REREAD_BEAT),
+        text.index(SABOTAGE_BEAT),
+        text.index(MISREAD_BEAT),
         text.index(REQUIRED_ENDING),
     ]
     assert positions == sorted(positions), positions
-    # Quote lock (criterion 3): "five more minutes" is the
-    # oversleep in the owner's own words; paraphrasing it
-    # would cost the instant legibility the opening buys.
-    assert "'five more minutes'" in text, text
-    # v1 regression lock: the management deflection scored
-    # mid-cluster in round 1 and must not creep back in.
-    assert "management" not in text, text
+    # Quote lock (criterion 1): the misreading must arrive
+    # as the owner's mumbled verdict, not the pillow's
+    # summary; paraphrasing it would flatten the backfire.
+    assert "'finally, the perfect pillow'" in text, text
+    # v2 regression locks: the confidentiality deflection
+    # plateaued in round 2 and must not creep back in.
+    assert "confidential" not in text, text
+    assert "pillow talk" not in text, text
+    # Second-pass hardening (added after the first full
+    # local run): the sabotage must stay total -- a pillow
+    # that only "sank a bit" has not acted, and the rescue
+    # plea collapses. Lock the intensifier and the single
+    # dash hinge that separates plea from act.
+    assert "completely flat" in text, text
+    assert text.count("--") == 1, text
+    assert words[6] == "--", words[6]
     return payload
 
 

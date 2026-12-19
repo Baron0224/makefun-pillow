@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/Baron0224/makefun-pillow/rank.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/leaderboard)
 [![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/Baron0224/makefun-pillow/reward.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
-The Pillow's Alibi: three alarms heard, zero responsibility accepted — "I am foam, not management." The program writes the one-line entry to /output/entry.txt.
+The Pillow's Alibi: a failed rescue — the pillow went completely flat under his head to wake him, he mumbled "finally, the perfect pillow," and slept an extra hour. The program writes the one-line entry to /output/entry.txt.
 
 ## Run it
 
